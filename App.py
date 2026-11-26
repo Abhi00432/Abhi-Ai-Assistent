@@ -205,3 +205,4 @@ if user_prompt := st.chat_input("Ask code, queries, or ideas..."):
 
         except requests.exceptions.RequestException as e:
             st.error(f"Connection Error: Backend server is unreachable. Details: {e}")
+        
